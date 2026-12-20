@@ -1,37 +1,38 @@
-<p align="center"><img src="assets/icon.png" width="128" alt="EditSimple 아이콘"></p>
+# YESHTML5 앱 배포
 
-# EditSimple
+YESHTML5 가 만든 앱의 배포 파일을 모아 두는 저장소입니다. 소스 코드는 포함하지 않습니다.
 
-글과 코드를 색으로 구분해 편집하는 macOS 텍스트 편집기입니다. 마크다운 미리보기와 Mermaid 그림, 코드 실행을 한 창에서 씁니다.
+## 앱 목록
 
-이 저장소는 배포 파일만 둡니다. 소스 코드는 포함하지 않습니다.
+| 앱 | 소개 | 최신 버전 | 다운로드 | 안내 |
+|---|---|---|---|---|
+| EditSimple | 글과 코드를 색으로 구분해 편집하는 macOS 텍스트 편집기 | 0.2.0 | [EditSimple-0.2.0-arm64.zip](https://github.com/yeshtml5/yeshtml5-release/releases/download/editsimple-v0.2.0/EditSimple-0.2.0-arm64.zip) | [editsimple/](editsimple/) |
 
-![EditSimple 다크 분할 화면](assets/screenshot-dark.png)
+지원 환경과 첫 실행 방법은 각 앱 폴더의 안내를 보세요.
 
-## 다운로드
+## 구조
 
-[최신 버전 받기](https://github.com/yeshtml5/editsimple-releases/releases/latest)
+```
+yeshtml5-release/
+├─ README.md          앱 목록 · 태그 규칙 · 새 앱 추가 방법
+└─ editsimple/
+   ├─ README.md       설치 · 첫 실행 · 기능 · 라이선스 고지
+   └─ assets/         아이콘 · 화면 캡처
+```
 
-- macOS 14 이상, Apple Silicon(arm64) 전용
+## 태그 규칙
 
-## 설치와 첫 실행
+릴리스 태그는 `<앱폴더>-v<버전>` 입니다. 예: `editsimple-v0.2.0`
 
-1. zip 을 풀어 `EditSimple.app` 을 응용 프로그램 폴더로 옮깁니다.
-2. 이 앱은 Apple 공증을 받지 않아 처음 열 때 macOS 가 막습니다.
-   - macOS 14: 앱을 우클릭 ▸ 열기 ▸ 열기
-   - macOS 15 이상: 한 번 열어 본 뒤 시스템 설정 ▸ 개인정보 보호 및 보안 ▸ 「그래도 열기」
-   - 터미널: `xattr -dr com.apple.quarantine /Applications/EditSimple.app`
+- GitHub 의 「Latest」는 저장소 전체에서 하나뿐이라 앱별 최신 버전을 가리키지 못합니다. 그래서 위 표와 각 앱 안내는 버전 태그를 직접 가리킵니다.
+- 새 버전을 올리면 표의 최신 버전과 다운로드 링크, 앱 폴더 안내의 링크를 함께 고칩니다.
+- 초기에 만든 `v0.2.0` 태그는 EditSimple 0.2.0 과 같은 파일입니다. 예전 링크가 끊기지 않도록 남겨 두었습니다.
 
-## 주요 기능
+## 새 앱 추가
 
-- 구문 색상, 줄 번호, 문서 탭, 폴더 창
-- 마크다운 미리보기(⇧⌘P)와 Mermaid 그림, SVG 저장
-- 코드 정리(⌃⌘B), 코드 실행(⌘R) — Python · JavaScript · 셸 · Swift · C · C++ · Go
-- 다크·라이트 테마 13종, HTML·PDF 내보내기
-- UTF-8 · UTF-16 · EUC-KR 읽기, 저장하지 않은 글 자동 복원
+1. 앱 이름을 소문자로 적은 폴더를 만듭니다. 예: `picker/`
+2. 폴더에 `README.md`(지원 환경 · 설치 · 첫 실행 · 기능 · 라이선스 고지)와 `assets/`(아이콘 · 화면 캡처)를 둡니다.
+3. `<앱폴더>-v<버전>` 태그로 릴리스를 만들고 배포 파일을 올립니다. 릴리스 설명에 SHA-256 을 적습니다.
+4. 위 앱 목록 표에 한 줄을 추가합니다.
 
-소개: https://yeshtml5.com/projects
-
-## 라이선스 고지
-
-앱에 포함된 오픈소스: mermaid(MIT) · marked(MIT) · Pretendard(OFL) · JetBrains Mono(OFL)
+소스 코드, 인증서, 키, 개인정보는 올리지 않습니다.
