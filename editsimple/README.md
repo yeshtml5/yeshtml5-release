@@ -10,7 +10,7 @@
 
 ## 다운로드
 
-[EditSimple 0.2.1 받기](https://github.com/yeshtml5/yeshtml5-release/releases/download/editsimple-v0.2.1/EditSimple-0.2.1-arm64.zip) · [릴리스 내용](https://github.com/yeshtml5/yeshtml5-release/releases/tag/editsimple-v0.2.1)
+[EditSimple 0.3.0 받기](https://github.com/yeshtml5/yeshtml5-release/releases/download/editsimple-v0.3.0/EditSimple-0.3.0-arm64.zip) · [릴리스 내용](https://github.com/yeshtml5/yeshtml5-release/releases/tag/editsimple-v0.3.0)
 
 - macOS 14 이상, Apple Silicon(arm64) 전용
 
@@ -24,7 +24,8 @@
 
 ## 주요 기능
 
-- 구문 색상, 줄 번호, 문서 탭, 폴더 창
+- 구문 색상, 줄 번호, 들여쓰기 가이드, 문서 탭
+- 폴더 창(즐겨찾기 · 트리 · 경로로 이동), 그림 파일 보기
 - 마크다운 미리보기(⇧⌘P)와 Mermaid 그림, SVG 저장
 - 코드 정리(⌃⌘B), 코드 실행(⌘R) — Python · JavaScript · 셸 · Swift · C · C++ · Go
 - 다크·라이트 테마 13종, HTML·PDF 내보내기
@@ -36,4 +37,4 @@
 
 ## 라이선스 고지
 
-앱에 포함된 오픈소스: mermaid(MIT) · marked(MIT) · Pretendard(OFL) · JetBrains Mono(OFL)
+앱에 포함된 오픈소스: mermaid(MIT) · marked(MIT) · Pretendard(OFL) · JetBrains Mono(OFL) · Material Icon Theme(MIT)

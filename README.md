@@ -6,7 +6,7 @@ YESHTML5 가 만든 앱의 배포 파일을 모아 두는 저장소입니다. �
 
 | 앱 | 소개 | 최신 버전 | 다운로드 | 안내 |
 |---|---|---|---|---|
-| EditSimple | 글과 코드를 색으로 구분해 편집하는 macOS 텍스트 편집기 | 0.2.1 | [EditSimple-0.2.1-arm64.zip](https://github.com/yeshtml5/yeshtml5-release/releases/download/editsimple-v0.2.1/EditSimple-0.2.1-arm64.zip) | [editsimple/](editsimple/) |
+| EditSimple | 글과 코드를 색으로 구분해 편집하는 macOS 텍스트 편집기 | 0.3.0 | [EditSimple-0.3.0-arm64.zip](https://github.com/yeshtml5/yeshtml5-release/releases/download/editsimple-v0.3.0/EditSimple-0.3.0-arm64.zip) | [editsimple/](editsimple/) |
 
 지원 환경과 첫 실행 방법은 각 앱 폴더의 안내를 보세요.
 
