@@ -24,17 +24,18 @@
 
 ## 주요 기능
 
-- 구문 색상, 줄 번호, 들여쓰기 가이드, 문서 탭
-- 폴더 창(즐겨찾기 · 트리 · 경로로 이동), 그림 파일 보기
+- 즐겨찾기와 폴더 탭, 펼쳐 보는 폴더 트리, 파일 종류별 아이콘, 그림 파일 보기
+- 폴더로 이동(⇧⌘G) 또는 우클릭 후 **경로로 이동…**. 전체 폴더 경로를 붙여넣으면 바로 이동합니다. 찾기 막대가 열려 있을 때는 ⇧⌘G로 이전 검색 결과를 찾습니다.
+- 구문 색상, 줄 번호, 문서 탭, 들여쓰기 가이드와 탭·스페이스 표시(¶)
 - 마크다운 미리보기(⇧⌘P)와 Mermaid 그림, SVG 저장
 - 코드 정리(⌃⌘B), 코드 실행(⌘R) — Python · JavaScript · 셸 · Swift · C · C++ · Go
 - 다크·라이트 테마 13종, HTML·PDF 내보내기
 - UTF-8 · UTF-16 · EUC-KR 읽기, 저장하지 않은 글 자동 복원
 
-소개: https://yeshtml5.com/projects
+[화면과 사용 방법 보기](https://yeshtml5.com/projects/19)
 
 이 앱의 릴리스 태그는 `editsimple-v<버전>` 입니다.
 
 ## 라이선스 고지
 
-앱에 포함된 오픈소스: mermaid(MIT) · marked(MIT) · Pretendard(OFL) · JetBrains Mono(OFL) · Material Icon Theme(MIT)
+앱에 포함된 오픈소스: mermaid(MIT) · marked(MIT) · Pretendard(OFL) · JetBrains Mono(OFL) · [Material Icon Theme](https://github.com/material-extensions/vscode-material-icon-theme)(MIT)
