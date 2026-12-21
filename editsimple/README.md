@@ -10,7 +10,7 @@
 
 ## 다운로드
 
-[EditSimple 0.4.0 받기](https://github.com/yeshtml5/yeshtml5-release/releases/download/editsimple-v0.4.0/EditSimple-0.4.0-arm64.zip) · [릴리스 내용](https://github.com/yeshtml5/yeshtml5-release/releases/tag/editsimple-v0.4.0)
+[EditSimple 0.4.1 받기](https://github.com/yeshtml5/yeshtml5-release/releases/download/editsimple-v0.4.1/EditSimple-0.4.1-arm64.zip) · [릴리스 내용](https://github.com/yeshtml5/yeshtml5-release/releases/tag/editsimple-v0.4.1)
 
 - macOS 14 이상, Apple Silicon(arm64) 전용
 
