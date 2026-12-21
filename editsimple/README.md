@@ -10,7 +10,7 @@
 
 ## 다운로드
 
-[EditSimple 0.3.0 받기](https://github.com/yeshtml5/yeshtml5-release/releases/download/editsimple-v0.3.0/EditSimple-0.3.0-arm64.zip) · [릴리스 내용](https://github.com/yeshtml5/yeshtml5-release/releases/tag/editsimple-v0.3.0)
+[EditSimple 0.4.0 받기](https://github.com/yeshtml5/yeshtml5-release/releases/download/editsimple-v0.4.0/EditSimple-0.4.0-arm64.zip) · [릴리스 내용](https://github.com/yeshtml5/yeshtml5-release/releases/tag/editsimple-v0.4.0)
 
 - macOS 14 이상, Apple Silicon(arm64) 전용
 
@@ -26,16 +26,19 @@
 
 - 즐겨찾기와 폴더 탭, 펼쳐 보는 폴더 트리, 파일 종류별 아이콘, 그림 파일 보기
 - 폴더로 이동(⇧⌘G) 또는 우클릭 후 **경로로 이동…**. 전체 폴더 경로를 붙여넣으면 바로 이동합니다. 찾기 막대가 열려 있을 때는 ⇧⌘G로 이전 검색 결과를 찾습니다.
-- 구문 색상, 줄 번호, 문서 탭, 들여쓰기 가이드와 탭·스페이스 표시(¶)
-- 마크다운 미리보기(⇧⌘P)와 Mermaid 그림, SVG 저장
+- 구문 색상, 줄 번호, 문서 탭, 들여쓰기 가이드와 탭·스페이스 표시(¶). 긴 줄은 화면 폭에서 접습니다
+- 마크다운 · HTML 미리보기(⇧⌘P)와 Mermaid 그림, SVG 저장
 - 코드 정리(⌃⌘B), 코드 실행(⌘R) — Python · JavaScript · 셸 · Swift · C · C++ · Go
-- 다크·라이트 테마 13종, HTML·PDF 내보내기
+- 다크·라이트 테마 18종(테마 창에서 찾아 미리 보고 적용), 내 테마 JSON 주고받기, HTML·PDF 내보내기
+- AI 맞춤법 검사 — 이 Mac 의 Apple Intelligence 로만 검사합니다(Apple Intelligence 를 지원하는 Mac, macOS 26 이상)
 - UTF-8 · UTF-16 · EUC-KR 읽기, 저장하지 않은 글 자동 복원
 
-[화면과 사용 방법 보기](https://yeshtml5.com/projects/19)
+[화면과 사용 방법 보기](https://yeshtml5.com/projects/19) · 앱 안에서는 도움말 ▸ EditSimple 사용법(⌘?)
 
 이 앱의 릴리스 태그는 `editsimple-v<버전>` 입니다.
 
-## 라이선스 고지
+## 라이선스
 
-앱에 포함된 오픈소스: mermaid(MIT) · marked(MIT) · Pretendard(OFL) · JetBrains Mono(OFL) · [Material Icon Theme](https://github.com/material-extensions/vscode-material-icon-theme)(MIT)
+EditSimple 은 MIT 라이선스입니다. 무료로 쓰고 고치고 나눠 줄 수 있습니다.
+
+앱에 포함된 오픈소스: mermaid(MIT) · marked(MIT) · Pretendard(OFL) · JetBrains Mono(OFL) · [Material Icon Theme](https://github.com/material-extensions/vscode-material-icon-theme)(MIT). 그림 색 팔레트 ColorBrewer · IBM Carbon(Apache 2.0). 전체 고지는 앱 안 `Contents/Resources` 의 `THIRD-PARTY-NOTICES.txt` 에 있습니다.
