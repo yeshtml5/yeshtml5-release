@@ -6,7 +6,7 @@ YESHTML5 가 만든 앱의 배포 파일을 모아 두는 저장소입니다. �
 
 | 앱 | 소개 | 최신 버전 | 다운로드 | 안내 |
 |---|---|---|---|---|
-| EditSimple | 글과 코드를 색으로 구분해 편집하는 macOS 텍스트 편집기 | 0.4.1 | [EditSimple-0.4.1-arm64.zip](https://github.com/yeshtml5/yeshtml5-release/releases/download/editsimple-v0.4.1/EditSimple-0.4.1-arm64.zip) | [editsimple/](editsimple/) |
+| 다듬이 (Dadeumi) | 글과 코드를 색으로 구분해 편집하는 macOS 텍스트 편집기. 예전 이름 EditSimple | 0.5.0 | [Dadeumi-0.5.0-arm64.zip](https://github.com/yeshtml5/yeshtml5-release/releases/download/dadeumi-v0.5.0/Dadeumi-0.5.0-arm64.zip) | [dadeumi/](dadeumi/) |
 
 지원 환경과 첫 실행 방법은 각 앱 폴더의 안내를 보세요.
 
@@ -15,17 +15,18 @@ YESHTML5 가 만든 앱의 배포 파일을 모아 두는 저장소입니다. �
 ```
 yeshtml5-release/
 ├─ README.md          앱 목록 · 태그 규칙 · 새 앱 추가 방법
-└─ editsimple/
+└─ dadeumi/
    ├─ README.md       설치 · 첫 실행 · 기능 · 라이선스 고지
    └─ assets/         아이콘 · 화면 캡처
 ```
 
 ## 태그 규칙
 
-릴리스 태그는 `<앱폴더>-v<버전>` 입니다. 예: `editsimple-v0.2.0`
+릴리스 태그는 `<앱폴더>-v<버전>` 입니다. 예: `dadeumi-v0.5.0`
 
 - GitHub 의 「Latest」는 저장소 전체에서 하나뿐이라 앱별 최신 버전을 가리키지 못합니다. 그래서 위 표와 각 앱 안내는 버전 태그를 직접 가리킵니다.
 - 새 버전을 올리면 표의 최신 버전과 다운로드 링크, 앱 폴더 안내의 링크를 함께 고칩니다.
+- 다듬이는 0.4.1 까지 EditSimple 이라는 이름이었습니다. 그때의 릴리스는 `editsimple-v<버전>` 태그에 그대로 있고, `editsimple/` 폴더에는 새 위치 안내만 남겼습니다.
 - 초기에 만든 `v0.2.0` 태그는 EditSimple 0.2.0 과 같은 파일입니다. 예전 링크가 끊기지 않도록 남겨 두었습니다.
 
 ## 새 앱 추가
