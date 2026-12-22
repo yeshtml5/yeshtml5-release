@@ -6,7 +6,7 @@ YESHTML5 가 만든 앱의 배포 파일을 모아 두는 저장소입니다. �
 
 | 앱 | 소개 | 최신 버전 | 다운로드 | 안내 |
 |---|---|---|---|---|
-| 다듬이 (Dadeumi) | 글과 코드를 색으로 구분해 편집하는 macOS 텍스트 편집기. 예전 이름 EditSimple | 0.5.1 | [Dadeumi-0.5.1-arm64.zip](https://github.com/yeshtml5/yeshtml5-release/releases/download/dadeumi-v0.5.1/Dadeumi-0.5.1-arm64.zip) | [dadeumi/](dadeumi/) |
+| 다듬이 (Dadeumi) | 글과 코드를 색으로 구분해 편집하는 macOS 텍스트 편집기. 예전 이름 EditSimple | 0.6.0 | [Dadeumi-0.6.0-arm64.zip](https://github.com/yeshtml5/yeshtml5-release/releases/download/dadeumi-v0.6.0/Dadeumi-0.6.0-arm64.zip) | [dadeumi/](dadeumi/) |
 
 지원 환경과 첫 실행 방법은 각 앱 폴더의 안내를 보세요.
 

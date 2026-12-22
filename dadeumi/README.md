@@ -12,7 +12,7 @@
 
 ## 다운로드
 
-[다듬이 0.5.1 받기](https://github.com/yeshtml5/yeshtml5-release/releases/download/dadeumi-v0.5.1/Dadeumi-0.5.1-arm64.zip) · [릴리스 내용](https://github.com/yeshtml5/yeshtml5-release/releases/tag/dadeumi-v0.5.1)
+[다듬이 0.6.0 받기](https://github.com/yeshtml5/yeshtml5-release/releases/download/dadeumi-v0.6.0/Dadeumi-0.6.0-arm64.zip) · [릴리스 내용](https://github.com/yeshtml5/yeshtml5-release/releases/tag/dadeumi-v0.6.0)
 
 - macOS 14 이상, Apple Silicon(arm64) 전용
 
@@ -31,6 +31,8 @@
 - 구문 색상, 줄 번호, 문서 탭, 들여쓰기 가이드와 탭·스페이스 표시(¶). 긴 줄은 화면 폭에서 접습니다
 - 마크다운 · HTML 미리보기(⇧⌘P)와 Mermaid 그림, SVG 저장
 - 코드 정리(⌃⌘B), 코드 실행(⌘R) — Python · JavaScript · 셸 · Swift · C · C++ · Go
+- 터미널(⌃⌘T) — 문서 탭 옆에서 로그인 셸을 열고, 보고 있는 폴더에서 시작합니다
+- 스포이드(⌃⌘C) — 화면 어디서든 색을 뽑아 HEX로 복사합니다
 - 다크·라이트 테마 18종(테마 창에서 찾아 미리 보고 적용), 내 테마 JSON 주고받기, HTML·PDF 내보내기
 - AI 맞춤법 검사 — 이 Mac 의 Apple Intelligence 로만 검사합니다(Apple Intelligence 를 지원하는 Mac, macOS 26 이상)
 - UTF-8 · UTF-16 · EUC-KR 읽기, 저장하지 않은 글 자동 복원
@@ -43,4 +45,4 @@
 
 다듬이는 MIT 라이선스입니다. 무료로 쓰고 고치고 나눠 줄 수 있습니다.
 
-앱에 포함된 오픈소스: mermaid(MIT) · marked(MIT) · Pretendard(OFL) · JetBrains Mono(OFL) · [Material Icon Theme](https://github.com/material-extensions/vscode-material-icon-theme)(MIT). 그림 색 팔레트 ColorBrewer · IBM Carbon(Apache 2.0). 전체 고지는 앱 안 `Contents/Resources` 의 `THIRD-PARTY-NOTICES.txt` 에 있습니다.
+앱에 포함된 오픈소스: mermaid(MIT) · marked(MIT) · SwiftTerm(MIT) · Pretendard(OFL) · JetBrains Mono(OFL) · [Material Icon Theme](https://github.com/material-extensions/vscode-material-icon-theme)(MIT). 그림 색 팔레트 ColorBrewer · IBM Carbon(Apache 2.0). 전체 고지는 앱 안 `Contents/Resources` 의 `THIRD-PARTY-NOTICES.txt` 에 있습니다.
