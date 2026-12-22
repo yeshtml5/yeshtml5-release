@@ -12,7 +12,7 @@
 
 ## 다운로드
 
-[다듬이 0.6.0 받기](https://github.com/yeshtml5/yeshtml5-release/releases/download/dadeumi-v0.6.0/Dadeumi-0.6.0-arm64.zip) · [릴리스 내용](https://github.com/yeshtml5/yeshtml5-release/releases/tag/dadeumi-v0.6.0)
+[다듬이 0.11.0 받기](https://github.com/yeshtml5/yeshtml5-release/releases/download/dadeumi-v0.11.0/Dadeumi-0.11.0-arm64.zip) · [릴리스 내용](https://github.com/yeshtml5/yeshtml5-release/releases/tag/dadeumi-v0.11.0)
 
 - macOS 14 이상, Apple Silicon(arm64) 전용
 
@@ -35,11 +35,13 @@
 - 스포이드(⌃⌘C) — 화면 어디서든 색을 뽑아 HEX로 복사합니다
 - 다크·라이트 테마 18종(테마 창에서 찾아 미리 보고 적용), 내 테마 JSON 주고받기, HTML·PDF 내보내기
 - AI 맞춤법 검사 — 이 Mac 의 Apple Intelligence 로만 검사합니다(Apple Intelligence 를 지원하는 Mac, macOS 26 이상)
+- 메뉴 막대 아이콘 — 다른 앱을 쓰다가 새 문서 · 클립보드 글 · 파일 · 즐겨찾기 폴더를 바로 엽니다
+- 비밀글(비밀번호로 잠그기), 표 편집, 화면 나누기
 - UTF-8 · UTF-16 · EUC-KR 읽기, 저장하지 않은 글 자동 복원
 
 [화면과 사용 방법 보기](https://yeshtml5.com/projects/19) · 앱 안에서는 도움말 ▸ 다듬이 사용법(⌘?)
 
-이 앱의 릴리스 태그는 `dadeumi-v<버전>` 입니다. 0.4.1 까지는 다듬이 이라는 이름이었고 태그는 `editsimple-v<버전>` 입니다.
+이 앱의 릴리스 태그는 `dadeumi-v<버전>` 입니다. 0.4.1 까지는 EditSimple 이라는 이름이었고 태그는 `editsimple-v<버전>` 입니다.
 
 ## 라이선스
 
