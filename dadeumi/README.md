@@ -12,9 +12,11 @@
 
 ## 다운로드
 
-[다듬이 0.23.0 받기](https://github.com/yeshtml5/yeshtml5-release/releases/download/dadeumi-v0.23.0/Dadeumi-0.23.0-arm64.zip) · [릴리스 내용](https://github.com/yeshtml5/yeshtml5-release/releases/tag/dadeumi-v0.23.0)
+[다듬이 0.23.2 받기](https://github.com/yeshtml5/yeshtml5-release/releases/download/dadeumi-v0.23.2/Dadeumi-0.23.2-arm64.zip) · [릴리스 내용](https://github.com/yeshtml5/yeshtml5-release/releases/tag/dadeumi-v0.23.2)
 
 - macOS 14 이상, Apple Silicon(arm64) 전용
+
+0.23.0에서 만든 보드는 카드와 완료 표시를 유지합니다. 보드를 편집해 저장하면 예전 그룹 위치와 연결 정보가 빠집니다. 이 정보가 필요하면 편집 전에 원본을 복사해 두세요.
 
 ## 설치와 첫 실행
 
@@ -26,6 +28,7 @@
 
 ## 주요 기능
 
+- 칸반 보드(`⇧⌘N`) — 새 보드를 열면 그룹과 카드가 바로 보입니다. 카드를 끌어 옮기고 왼쪽 원을 눌러 완료합니다. **파일 ▸ 칸반 보드**에서 이름 변경, JSON 보기와 불러오기·내보내기를 할 수 있습니다.
 - 즐겨찾기와 폴더 탭, 펼쳐 보는 폴더 트리, 파일 종류별 아이콘, 그림 파일 보기
 - 폴더로 이동(⇧⌘G) 또는 우클릭 후 **경로로 이동…**. 전체 폴더 경로를 붙여넣으면 바로 이동합니다. 찾기 막대가 열려 있을 때는 ⇧⌘G로 이전 검색 결과를 찾습니다.
 - 구문 색상, 줄 번호, 문서 탭, 들여쓰기 가이드와 탭·스페이스 표시(¶). 긴 줄은 화면 폭에서 접습니다
