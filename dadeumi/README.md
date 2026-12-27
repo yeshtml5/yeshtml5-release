@@ -12,7 +12,7 @@
 
 ## 다운로드
 
-[다듬이 0.23.2 받기](https://github.com/yeshtml5/yeshtml5-release/releases/download/dadeumi-v0.23.2/Dadeumi-0.23.2-arm64.zip) · [릴리스 내용](https://github.com/yeshtml5/yeshtml5-release/releases/tag/dadeumi-v0.23.2)
+[다듬이 0.24.0 받기](https://github.com/yeshtml5/yeshtml5-release/releases/download/dadeumi-v0.24.0/Dadeumi-0.24.0-arm64.zip) · [릴리스 내용](https://github.com/yeshtml5/yeshtml5-release/releases/tag/dadeumi-v0.24.0)
 
 - macOS 14 이상, Apple Silicon(arm64) 전용
 
